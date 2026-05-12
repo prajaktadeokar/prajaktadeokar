@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Prajakta Deokar
 
-🚀 Data Engineer | Azure | PySpark | ETL Pipelines | Python | SQL | Airflow
+🚀 Data Engineer | Azure | PySpark | ETL Pipelines | Python | SQL | Airflow | Azure Data Factory | Databricks 
 
 ---
 
@@ -53,8 +53,7 @@ API → Azure Data Factory → ADLS Gen2 → Databricks → Gold Layer
 ## 📂 Projects
 
 👉 [End-to-End Azure Data Pipeline] (https://github.com/prajaktadeokar/End_To_End_Azure_car_Sales_project))
-
-*(More projects coming: Streaming pipeline with Kafka + Spark)*
+[Uber ride Streaming Data Pipeline] (https://github.com/prajaktadeokar/End_To_End_Streaming_Data_Engineering_Project))
 
 ---
 
