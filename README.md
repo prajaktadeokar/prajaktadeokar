@@ -40,6 +40,18 @@ API → Azure Data Factory → ADLS Gen2 → Databricks → Gold Layer
 * Automated workflows using **ADF pipelines**
 * Ensured data quality using validation checks
 
+### 🚖 Real-Time Uber Ride Streaming Pipeline
+An end-to-end batch + real-time data pipeline on Azure that turns raw ride data into analytics-ready Delta tables using Medallion Architecture.
+
+**Tech:** `Azure Data Factory` `Azure Event Hubs (Kafka)` `Azure Databricks` `PySpark` `Delta Lake` `Databricks Declarative Pipelines`
+
+- 🔄 Ingested historical data via **ADF** and live ride events via **Event Hubs** using the Kafka protocol
+- 🏗️ Structured data into **Bronze → Silver → Gold** layers, with **star-schema** Gold tables for reporting
+- 🧹 Cleansed, deduplicated and aggregated streaming data with **schema enforcement**, **checkpointing** and **fault tolerance**
+- 📐 Implemented **SCD Type 1 and Type 2** for dimension tables
+- ⚡ Tuned Spark with **partitioning, caching and AQE**
+- 📊 Published curated Delta tables in **Databricks Catalog** for BI consumption
+
 ---
 
 ## ⚡ Key Achievements
