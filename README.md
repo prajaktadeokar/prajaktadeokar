@@ -24,6 +24,14 @@ I specialize in designing end-to-end data solutions using modern data engineerin
 **Tools:** Git, Docker
 
 ---
+### 🏅 Certifications
+
+| Certification | Issuer | Date |
+|---|---|---|
+| 🥇 **Azure Databricks Data Engineer Associate (DP-750)** | Microsoft | Nov 2026 |
+| ☁️ **Azure Fundamentals (AZ-900)** | Microsoft | May 2022 |
+
+---
 
 ## 🔥 Featured Project
 
